@@ -22,6 +22,8 @@ It reports correctness, security, maintainability, plan adherence, stability, du
 
 The framework is published. The first small-sample, non-conclusive **negative-control** pilot is available in [results/2026-08-24-initial-pilot.md](results/2026-08-24-initial-pilot.md). A representative result must use architectural, multi-file, or integration-sensitive tasks and pass the publication rules in [PROTOCOL.md](PROTOCOL.md).
 
+The actual target experiment is specified in [LIFECYCLE-BENCHMARK.md](LIFECYCLE-BENCHMARK.md): a zero-to-project, multi-phase journey with diagrams, context resets, a late contract change, and final hidden integration/security gates.
+
 ## Quick start
 
 Requires Python 3.11+ and no third-party packages.
