@@ -18,7 +18,7 @@ It reports correctness, security, maintainability, plan adherence, stability, du
 
 ## Status
 
-The framework is published; no comparative result has been published under protocol v1. A result belongs in this repository only after it passes the publication rules in [PROTOCOL.md](PROTOCOL.md).
+The framework is published. The first small-sample, non-conclusive pilot is available in [results/2026-08-24-initial-pilot.md](results/2026-08-24-initial-pilot.md). A broader result belongs in this repository only after it passes the publication rules in [PROTOCOL.md](PROTOCOL.md).
 
 ## Quick start
 
