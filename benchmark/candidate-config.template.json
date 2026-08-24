@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "candidates": [
+    {
+      "id": "normal_agent",
+      "agent": "replace-with-agent",
+      "model": "replace-with-model",
+      "model_version": "replace-with-pinned-version",
+      "effort": "replace-with-effort",
+      "workflow_version": "no-project-workflow-skill",
+      "base_prompt_profile_sha256": "replace-with-the-same-base-prompt-profile-sha256",
+      "workflow_profile_sha256": "replace-with-empty-workflow-profile-sha256",
+      "tool_profile_sha256": "replace-with-tool-profile-sha256"
+    },
+    {
+      "id": "arkenstone_blueprint",
+      "agent": "replace-with-the-same-agent",
+      "model": "replace-with-the-same-model",
+      "model_version": "replace-with-the-same-pinned-version",
+      "effort": "replace-with-the-same-effort",
+      "workflow_version": "structured-workflow-v1",
+      "base_prompt_profile_sha256": "replace-with-the-same-base-prompt-profile-sha256",
+      "workflow_profile_sha256": "replace-with-declared-skill-profile-sha256",
+      "tool_profile_sha256": "replace-with-the-same-tool-profile-sha256"
+    }
+  ]
+}

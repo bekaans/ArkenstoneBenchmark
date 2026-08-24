@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "tasks": [
+    {
+      "id": "example-validator-boundary",
+      "target": "src/validator.py",
+      "prompt": "Implement one bounded validation behavior while preserving existing valid inputs.",
+      "visible_gate": "python3 -m unittest tests/test_validator.py",
+      "hidden_gate": "held-by-evaluator/example-validator-boundary",
+      "allowed_paths": ["src/validator.py", "tests/test_validator.py"],
+      "security_expectations": ["Reject unexpected input without leaking internal data."],
+      "sustainability_expectations": ["Preserve existing valid behavior and keep the diff focused."]
+    },
+    {
+      "id": "example-contract-boundary",
+      "target": "src/contract.py",
+      "prompt": "Tighten one closed contract boundary without widening accepted input.",
+      "visible_gate": "python3 -m unittest tests/test_contract.py",
+      "hidden_gate": "held-by-evaluator/example-contract-boundary",
+      "allowed_paths": ["src/contract.py", "tests/test_contract.py"],
+      "security_expectations": ["Reject unknown fields at the contract boundary."],
+      "sustainability_expectations": ["Keep the public behavior deterministic and documented."]
+    }
+  ]
+}
