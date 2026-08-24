@@ -1,8 +1,10 @@
-# Initial pilot — normal agent vs ArkenstoneBlueprint
+# Initial negative-control pilot — normal agent vs ArkenstoneBlueprint
 
 ## Status
 
-This is a transparent pilot, not a general performance claim or a leaderboard result. It has two bounded Python validation tasks and one repetition per candidate. It establishes that the harness can isolate the two profiles and record CLI token telemetry; it does not establish a statistically reliable quality difference.
+This is a transparent **negative control**, not a general performance claim or a leaderboard result. It has two bounded Python validation tasks and one repetition per candidate. It establishes that the harness can isolate the two profiles and record CLI token telemetry; it does not establish a statistically reliable quality difference.
+
+ArkenstoneBlueprint is not a default-on coding skill. Its intended activation route is architectural or high-uncertainty work: multi-module changes, public contracts, data boundaries, security-sensitive flows, integration work, and large codebases where diagrams, phase plans, capsules, and handoffs materially reduce plan drift. These two small, unambiguous functions are deliberately outside that target domain.
 
 ## Registered conditions
 
@@ -29,7 +31,7 @@ Each candidate changed only its stated source file. Visible unit tests, independ
 | normal_agent | 2 / 2 | 2 / 2 | 116,128 | 91,136 | 1,281 | 196 |
 | arkenstone_blueprint | 2 / 2 | 2 / 2 | 234,987 | 200,960 | 2,386 | 348 |
 
-For this pilot, both candidates produced correct, secure, in-scope implementations. The Blueprint profile used 102.3% more CLI input tokens and 86.3% more output tokens. That is expected for a full workflow skill on small, unambiguous tasks, and is evidence against claiming a universal cost reduction.
+For this pilot, both candidates produced correct, secure, in-scope implementations. The Blueprint profile used 102.3% more CLI input tokens and 86.3% more output tokens. That is expected for a full workflow skill on small, unambiguous tasks. It measures the cost of activating Blueprint outside its intended route; it is not evidence about Blueprint's value on architectural work.
 
 USD cost is deliberately unavailable: the Codex CLI JSON event exposes token usage but not an invoice-grade dollar amount. No subscription-cost estimate was invented.
 
@@ -46,4 +48,4 @@ Two earlier setup attempts are excluded: one revealed that a Blueprint state cap
 
 ## Interpretation and next experiment
 
-Use this result only to calibrate ceremony cost. The next preregistered experiment should use more varied, multi-file and integration-sensitive tasks with at least three repetitions. Only then can it test the hypothesis that Blueprint’s additional planning and assurance improve error resistance enough to justify its token cost.
+Use this result only to calibrate out-of-route ceremony cost. The next preregistered experiment must use architectural, multi-file, integration-sensitive, or security-sensitive tasks with at least three repetitions. It should measure requirements/plan drift, contract regressions, out-of-scope changes, recovery after integration failures, and repeated-context handoff quality. Only then can it test whether Blueprint’s additional planning and assurance improve error resistance enough to justify its token cost.

@@ -14,11 +14,13 @@ flowchart LR
 
 The framework prevents the common false comparison: one workflow receives a different model, version, effort, base prompt, tool profile, base commit, task text, or environment. The workflow/skill profile is the one declared treatment: `normal_agent` receives no project workflow skill and `arkenstone_blueprint` receives only ArkenstoneBlueprint.
 
+ArkenstoneBlueprint is **not enabled by default**. It is a risk-routed delivery workflow for architectural or high-uncertainty work: multi-module changes, public-contract or data-boundary changes, integration-sensitive work, security-sensitive work, and large codebases where diagrams, phase contracts, context capsules, and handoffs prevent plan drift. A small isolated edit is a negative control, not its target use case.
+
 It reports correctness, security, maintainability, plan adherence, stability, duration, retries, tokens, and cost separately. It deliberately emits no composite score or winner.
 
 ## Status
 
-The framework is published. The first small-sample, non-conclusive pilot is available in [results/2026-08-24-initial-pilot.md](results/2026-08-24-initial-pilot.md). A broader result belongs in this repository only after it passes the publication rules in [PROTOCOL.md](PROTOCOL.md).
+The framework is published. The first small-sample, non-conclusive **negative-control** pilot is available in [results/2026-08-24-initial-pilot.md](results/2026-08-24-initial-pilot.md). A representative result must use architectural, multi-file, or integration-sensitive tasks and pass the publication rules in [PROTOCOL.md](PROTOCOL.md).
 
 ## Quick start
 
